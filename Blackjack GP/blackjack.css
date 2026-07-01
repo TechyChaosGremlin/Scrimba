@@ -1,0 +1,51 @@
+body{
+    font-family: 'Trebuchet MS', sans-serif;
+    background-image: url("table.jpg");
+    background-size: cover;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+}
+
+.paragraph-container {
+  display: flex; /* Aligns child items horizontally */
+  gap: 8px;      /* Reduced space between the two paragraphs */
+  justify-content: center; /* Center the items inside the container */
+  align-items: center; /* Vertically center items if they have different heights */
+  text-align: center;
+
+  flex: 0 0 auto; /* Prevent paragraphs from stretching to fill space */
+  margin: 0;      /* Remove default paragraph margins */
+  flex: 1;       /* Forces both paragraphs to take up equal width */
+}
+
+h1 {
+    color: goldenrod;
+}
+
+#message-el{
+    font-style: italic;
+}
+
+#cards-el {
+    margin: 0 0 8px;
+    min-height: 80px;
+}
+
+#sum-el {
+    margin: 0;
+    margin-bottom: 8px;
+}
+
+Button{
+    background-color: goldenrod;
+    color: #016f32;
+    width: 150px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-weight: bold;
+    border: none;
+    border-radius: 2px;
+    margin-bottom: 2px;
+    margin-top: 2px;
+} 
